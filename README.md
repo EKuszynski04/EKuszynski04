@@ -41,7 +41,7 @@ A practice Windows Active Directory lab designed about a fictitious educational 
 
 - Integrated SIEM and security monitoring
 
-## 💻 Academic Projects
+## 💻 Academic Projects 💻
 
 ### `Distributed Systems Project`
 
